@@ -1,0 +1,15 @@
+{
+    "advertisement": {
+        "interstitial": {
+            "placements": [
+                { "id": "match_end" }
+            ]
+        },
+        "rewarded": {
+            "placementFallback": "coins",
+            "placements": [
+                { "id": "coins" }
+            ]
+        }
+    }
+}
