@@ -1,1 +1,1 @@
-{"advertisement":{"initialInterstitialDelay":0,"interstitial":{"placements":[{"id":"match_end"}]},"rewarded":{"placementFallback":"coins","placements":[{"id":"coins"}]}}}
+{"advertisement":{"initialInterstitialDelay":1,"interstitial":{"placements":[{"id":"match_end"}]},"rewarded":{"placementFallback":"coins","placements":[{"id":"coins"}]}}}
